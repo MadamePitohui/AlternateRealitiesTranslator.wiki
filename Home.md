@@ -2,9 +2,9 @@ Follow this 305Soft Wiki outline:
 
 A. Overview
 
-Project name:
+Project name: Alternate Realities Translator
 
-Purpose: Provide a high-level overview of the project, including its goals and objectives.
+Purpose: Provide quality translations with sign and information on sign.
 
 Brief description:
 
