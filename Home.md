@@ -13,4 +13,10 @@ ART is a fun way of learning sign language. You get to learn by your self with i
 * Self learning 
 
 ### Technologies used 
+* Fluterflow
+* Dart
+* Firebasse
+* Firestore
+
+
 
